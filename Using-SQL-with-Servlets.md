@@ -29,6 +29,8 @@ out.println(results.get(0).get(0))
 
 When iterating through tables using loops, just remember that the first get is the row and the second get is the column
 
+### getID(String SQL)
+This method is similar to executeQuery, but it only returns the first result and it returns it as an integer - it is helpful for getting the ID of a single query. 
 
 ### executeUpdate(String SQL)
 This method is used to execute SQL updates. There shouldn't be too many problems - just type in the SQL.
