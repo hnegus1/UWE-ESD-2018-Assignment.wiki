@@ -16,6 +16,10 @@ Output:
 
 ![](https://media.discordapp.net/attachments/334434252466683904/511665197275152384/unknown.png?width=883&height=142)
 
+## Don't forget:
+
+You'll need to deploy the web service first. Right click on the web service project and click deploy.
+
 
 
 
