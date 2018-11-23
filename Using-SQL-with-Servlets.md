@@ -6,7 +6,7 @@ I have made an easy way to execute SQL commands from servlets without having to 
 
 The SQL methods that you use have been written in a config class. This class runs when the Servlet first runs. To instantiate the class, simply use the following code towards the beginning of your servlet.
 
-`Database db= (Database) getServletContext().getAttribute("db");`
+`Database db = (Database) getServletContext().getAttribute("db");`
 
 ## Methods
 
@@ -21,7 +21,7 @@ Example:
 
 ```Java
 //First row and column of TABLE_NAME is 'Peanuts'
-results=config.executeQuery("SELECT * FROM TABLE_NAME)"  
+results=db.executeQuery("SELECT * FROM TABLE_NAME)"  
 out.println(results.get(0).get(0))
 
 ```
