@@ -21,7 +21,7 @@ Example:
 
 ```Java
 //First row and column of TABLE_NAME is 'Peanuts'
-results=db.executeQuery("SELECT * FROM TABLE_NAME)"  
+results=db.executeQuery("SELECT * FROM TABLE_NAME")  
 out.println(results.get(0).get(0))
 
 ```
